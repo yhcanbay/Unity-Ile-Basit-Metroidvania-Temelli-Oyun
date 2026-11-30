@@ -49,7 +49,7 @@ public class DashAbility : BaseAbility
     }
     private void TryToDash(InputAction.CallbackContext context)
     {
-        if (!isPermitted || !linkedPhysicsControl.getCanAirDash() || linkedStateMachine.currentState == PlayerStates.State.Knockback)
+        if (!isPermitted || !linkedPhysicsControl.getCanAirDash() || linkedStateMachine.currentState == PlayerStates.State.Knockback || linkedStateMachine.currentState == PlayerStates.State.Reload)
         {
             return;
         }

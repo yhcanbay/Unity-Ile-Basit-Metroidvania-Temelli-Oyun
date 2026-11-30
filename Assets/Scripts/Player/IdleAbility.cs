@@ -23,6 +23,6 @@ public class IdleAbility : BaseAbility
     }
     public override void UpdateAnimator()
     {
-        linkedAnimator.SetBool(idleParameterInt, PlayerStates.State.Idle == linkedStateMachine.currentState);
+        linkedAnimator.SetBool(idleParameterInt, PlayerStates.State.Idle == linkedStateMachine.currentState || linkedStateMachine.currentState == PlayerStates.State.Reload);
     }
 }

@@ -74,7 +74,8 @@ public class CrouchAbility : BaseAbility
         }
         if (!linkedPhysicsControl.grounded 
             || linkedStateMachine.currentState == PlayerStates.State.Dash
-            || linkedStateMachine.currentState == PlayerStates.State.Ladders)
+            || linkedStateMachine.currentState == PlayerStates.State.Ladders
+            || linkedStateMachine.currentState == PlayerStates.State.Reload)
         {
             return;
         }

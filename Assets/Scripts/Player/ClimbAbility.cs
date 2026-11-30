@@ -59,7 +59,7 @@ public class ClimbAbility : BaseAbility
     }
     private void TryToClimb(InputAction.CallbackContext context)
     {
-        if (!isPermitted || linkedStateMachine.currentState==PlayerStates.State.Knockback)
+        if (!isPermitted || linkedStateMachine.currentState==PlayerStates.State.Knockback || linkedStateMachine.currentState == PlayerStates.State.Reload)
         {
             return;
         }

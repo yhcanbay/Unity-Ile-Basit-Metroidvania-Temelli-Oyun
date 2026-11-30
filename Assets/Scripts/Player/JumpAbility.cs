@@ -68,7 +68,7 @@ public class JumpAbility : BaseAbility
     }
     private void tryToJump(InputAction.CallbackContext value)
     {
-        if (!isPermitted || linkedStateMachine.currentState == PlayerStates.State.Knockback)
+        if (!isPermitted || linkedStateMachine.currentState == PlayerStates.State.Knockback || linkedStateMachine.currentState == PlayerStates.State.Reload)
         {
             return;
         }

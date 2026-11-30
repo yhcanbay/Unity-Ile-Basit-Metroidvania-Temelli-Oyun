@@ -13,6 +13,7 @@ public class PlayerStates
         Ladders,
         Ignore,
         Knockback,
-        Death
+        Death,
+        Reload
     }
 }

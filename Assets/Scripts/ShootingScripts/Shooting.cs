@@ -89,7 +89,7 @@ public class Shooting : MonoBehaviour
 
     private void Shoot()
     {
-        if(currentWeapon.currentAmmo <= 0)
+        if(currentWeapon.currentAmmo <= 0 || currentWeapon.isReloading)
         {
             return;
         }
@@ -138,5 +138,5 @@ public class Shooting : MonoBehaviour
         yield return new WaitForSeconds(currentWeapon.visibleLineTime);
         lineRenderer.positionCount = 0;
         isShootLineActive = false;
-    }
+    }           
 }
