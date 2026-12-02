@@ -20,6 +20,12 @@ public class Player : MonoBehaviour
     [Header("Primary Weapon")]
     public GameObject primaryWeaponPrefab;
 
+    [Header("WeaponPositions")]
+    [SerializeField] private Transform standingWeaponPosition;
+    [SerializeField] private Transform crouchWeaponPosition;
+    [SerializeField] private Transform shootUpWeaponPosition;
+    private Transform currentWeaponPosition;
+
     private void Awake()
     {
         stateMachine = new StateMachine();
@@ -68,4 +74,49 @@ public class Player : MonoBehaviour
         transform.Rotate(0, 180, 0);
         FacingRight = !FacingRight;
     }
+
+    public void SetCrouchShootPosition()
+    {
+        if(currentWeaponType == ItemTypes.PrimaryWeapon)
+        {
+            currentWeaponPrefab.transform.position = crouchWeaponPosition.position;
+            currentWeaponPosition = crouchWeaponPosition;
+            SetWeaponRotation(0,0,0);
+        }
+    }
+
+    public void SetStandShootPosition()
+    {
+        if(currentWeaponType == ItemTypes.PrimaryWeapon)
+        {
+            currentWeaponPrefab.transform.position = standingWeaponPosition.position;
+            currentWeaponPosition = standingWeaponPosition;
+            SetWeaponRotation(0,0,0);
+        }
+    }
+
+    public void SetShootUpShootPosition()
+    {
+        if(currentWeaponType == ItemTypes.PrimaryWeapon)
+        {
+            currentWeaponPrefab.transform.position = shootUpWeaponPosition.position;
+            currentWeaponPosition = shootUpWeaponPosition;
+            SetWeaponRotation(0,0,90);
+        }
+    }
+
+    private void SetWeaponRotation(float x, float y, float z)
+    {
+            currentWeaponPrefab.transform.localEulerAngles = new Vector3(x, y, z);
+    }
+
+    public void ActivateCurrentWeapon()
+    {
+        currentWeaponPrefab.SetActive(true);
+    }
+    public void DeactivateCurrentWeapon()
+    {
+        currentWeaponPrefab.SetActive(false);
+    }
+    
 }

@@ -32,10 +32,12 @@ public class ClimbAbility : BaseAbility
     {
         linkedPhysicsControl.ResetVelocity();
         linkedPhysicsControl.DisableGravity();
+        player.DeactivateCurrentWeapon();
     }
     public override void ExitAbility()
     {
         linkedPhysicsControl.EnableGravity();
+        player.ActivateCurrentWeapon();
     }
     public override void ProcessAbility()
     {

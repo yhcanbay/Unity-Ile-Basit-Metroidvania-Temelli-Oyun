@@ -14,6 +14,7 @@ public class PlayerStates
         Ignore,
         Knockback,
         Death,
-        Reload
+        Reload,
+        ShootUp
     }
 }

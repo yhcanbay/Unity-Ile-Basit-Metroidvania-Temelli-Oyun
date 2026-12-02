@@ -19,7 +19,7 @@ public class CrouchAbility : BaseAbility
 
     private string crouchAnimParameterName = "Crouch";
     private int crouchParameterInt;
-
+       
     protected override void Initialization()
     {
         base.Initialization();
@@ -40,11 +40,14 @@ public class CrouchAbility : BaseAbility
         linkedPhysicsControl.ResetVelocity();
         linkedPhysicsControl.SwitchCollider();
         player.playerStats.EnableCrounchStatCollider();
+        player.SetCrouchShootPosition();
+
     }
     public override void ExitAbility()
     {
         linkedPhysicsControl.SwitchCollider();
         player.playerStats.EnableStandingStatCollider();
+        player.SetStandShootPosition();
     }
     public override void ProcessAbility()
     {

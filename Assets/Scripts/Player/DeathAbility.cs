@@ -13,6 +13,7 @@ public class DeathAbility : BaseAbility
 
     public override void EnterAbility()
     {
+        player.DeactivateCurrentWeapon();
         linkedPhysicsControl.ResetVelocity();
         linkedInput.DisablePlayerMap();
     }

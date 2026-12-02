@@ -15,6 +15,11 @@ public class WallSlideAbility : BaseAbility
     public override void EnterAbility()
     {
         linkedPhysicsControl.rb.linearVelocity = Vector2.zero;
+        player.DeactivateCurrentWeapon();
+    }
+    public override void ExitAbility()
+    {
+        player.ActivateCurrentWeapon();
     }
     public override void ProcessAbility()
     {
@@ -39,4 +44,5 @@ public class WallSlideAbility : BaseAbility
     {
         linkedAnimator.SetBool(wallSlideParameterInt, linkedStateMachine.currentState == PlayerStates.State.WallSlide);
     }
+    
 }
