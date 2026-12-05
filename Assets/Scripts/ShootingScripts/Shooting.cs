@@ -7,6 +7,7 @@ public class Shooting : MonoBehaviour
 {
     [Header("References")]
     public InputActionReference shootActionRef;
+    public InputActionReference changeWeaponActionRef;
     public Weapon currentWeapon;
     public Player player;
 
@@ -28,12 +29,15 @@ public class Shooting : MonoBehaviour
     {
         shootActionRef.action.performed += TryToShoot;
         shootActionRef.action.canceled += StopShoot;
+        changeWeaponActionRef.action.performed += TryToChangeWeapon;
+        
     }
 
     private void OnDisable()
     {
         shootActionRef.action.performed -= TryToShoot;
         shootActionRef.action.canceled -= StopShoot;
+        changeWeaponActionRef.action.performed -= TryToChangeWeapon;
     }
 
     void Start()
@@ -57,6 +61,12 @@ public class Shooting : MonoBehaviour
             Shoot();
         }
     }
+
+    private void TryToChangeWeapon(InputAction.CallbackContext context)
+    {
+        
+    }
+
     private void TryToShoot(InputAction.CallbackContext context)
     {
         if (currentWeapon == null

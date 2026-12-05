@@ -3945,7 +3945,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 3.90625
+  orthographic size: 4.5416665
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -3970,7 +3970,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.570592, y: 3.6799989, z: -10}
+  m_LocalPosition: {x: -3.8770852, y: 3.6799989, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -11788,6 +11788,10 @@ PrefabInstance:
       propertyPath: minimapCanvasGroup
       value: 
       objectReference: {fileID: 1562675026}
+    - target: {fileID: 4656318886896328213, guid: ff857c7ed9980d145a79fea04acf2afe, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 519420031}
     - target: {fileID: 5511653205919492349, guid: ff857c7ed9980d145a79fea04acf2afe, type: 3}
       propertyPath: m_Name
       value: Player

@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3125276237938943361
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 167419172250879209, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_Icon
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 436136271633239755, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.116
+      objectReference: {fileID: 0}
+    - target: {fileID: 436136271633239755, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.141
+      objectReference: {fileID: 0}
+    - target: {fileID: 2379245166094459971, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.754
+      objectReference: {fileID: 0}
+    - target: {fileID: 2379245166094459971, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.341
+      objectReference: {fileID: 0}
+    - target: {fileID: 2379245166094459971, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2379245166094459971, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2379245166094459971, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2379245166094459971, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2379245166094459971, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2379245166094459971, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2379245166094459971, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2379245166094459971, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3283445523444385292, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.292
+      objectReference: {fileID: 0}
+    - target: {fileID: 3283445523444385292, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4157807093797017292, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_Icon
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 5952654083531385688, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_Name
+      value: Gun Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 6635196523095684260, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -8470191084132510962, guid: 4e0dfd67280910543b4a84d0d73165f2, type: 3}
+    - target: {fileID: 6635196523095684260, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_SortingLayer
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6635196523095684260, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6635196523095684260, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -2130661409
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5952654083531385688, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 814017949158328972}
+  m_SourcePrefab: {fileID: 100100000, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+--- !u!4 &490349615966462861 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3283445523444385292, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+  m_PrefabInstance: {fileID: 3125276237938943361}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3265744761344830282 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 436136271633239755, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+  m_PrefabInstance: {fileID: 3125276237938943361}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &8773897694847127257 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5952654083531385688, guid: 4e658db5d279a4c4483443c81facb6f3, type: 3}
+  m_PrefabInstance: {fileID: 3125276237938943361}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &814017949158328972
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8773897694847127257}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 175f6777a4f95ad49aab66d4cdb2c78e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Weapon
+  ID: Gun
+  itemType: 1
+  damage: 3
+  shootCooldown: 0.2
+  isAutomatic: 0
+  currentAmmo: 10
+  maxAmmo: 30
+  storageAmmo: 600
+  reloadTime: 1
+  isReloading: 0
+  shootingPoint: {fileID: 490349615966462861}
+  shellSpawnPoint: {fileID: 3265744761344830282}
+  shellPrefab: {fileID: 0}
+  weaponIconSprite: {fileID: -6683278251990477859, guid: 6fbad91c5d479894d92ed3642b9a5a2d, type: 3}
+  visibleLineTime: 0.08

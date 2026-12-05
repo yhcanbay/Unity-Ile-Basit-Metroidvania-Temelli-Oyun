@@ -15,6 +15,7 @@ public class GatherInput : MonoBehaviour
     public InputActionReference dashActionRef;
     public InputActionReference ladderActionRef;
     public InputActionReference interactActionRef;
+
     [HideInInspector]
     public float horizontalInput;
     [HideInInspector]

@@ -20,10 +20,19 @@ public class Player : MonoBehaviour
     [Header("Primary Weapon")]
     public GameObject primaryWeaponPrefab;
 
+    [Header("Secondary Weapon")]
+    public GameObject secondaryWeaponPrefab;
+
     [Header("WeaponPositions")]
     [SerializeField] private Transform standingWeaponPosition;
     [SerializeField] private Transform crouchWeaponPosition;
     [SerializeField] private Transform shootUpWeaponPosition;
+
+    [Header("GunPositions")]
+    [SerializeField] private Transform standingGunPosition;
+    [SerializeField] private Transform crouchGunPosition;
+    [SerializeField] private Transform shootUpGunPosition;
+    
     private Transform currentWeaponPosition;
 
     private void Awake()
@@ -81,8 +90,12 @@ public class Player : MonoBehaviour
         {
             currentWeaponPrefab.transform.position = crouchWeaponPosition.position;
             currentWeaponPosition = crouchWeaponPosition;
-            SetWeaponRotation(0,0,0);
+        }else if(currentWeaponType == ItemTypes.SecondaryWeapon)
+        {
+            currentWeaponPrefab.transform.position = crouchGunPosition.position;
+            currentWeaponPosition = crouchGunPosition;
         }
+            SetWeaponRotation(0,0,0);
     }
 
     public void SetStandShootPosition()
@@ -91,8 +104,12 @@ public class Player : MonoBehaviour
         {
             currentWeaponPrefab.transform.position = standingWeaponPosition.position;
             currentWeaponPosition = standingWeaponPosition;
-            SetWeaponRotation(0,0,0);
+        }else if(currentWeaponType == ItemTypes.SecondaryWeapon)
+        {
+            currentWeaponPrefab.transform.position = standingGunPosition.position;
+            currentWeaponPosition = standingGunPosition;
         }
+        SetWeaponRotation(0,0,0);
     }
 
     public void SetShootUpShootPosition()
@@ -101,8 +118,12 @@ public class Player : MonoBehaviour
         {
             currentWeaponPrefab.transform.position = shootUpWeaponPosition.position;
             currentWeaponPosition = shootUpWeaponPosition;
-            SetWeaponRotation(0,0,90);
+        }else if(currentWeaponType == ItemTypes.SecondaryWeapon)
+        {
+            currentWeaponPrefab.transform.position = shootUpGunPosition.position;
+            currentWeaponPosition = shootUpGunPosition;
         }
+        SetWeaponRotation(0,0,90);
     }
 
     private void SetWeaponRotation(float x, float y, float z)
